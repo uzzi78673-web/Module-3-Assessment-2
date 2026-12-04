@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>100-Piece Eiffel Tower Jigsaw Puzzle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Eiffel Tower Sunset — 100-Piece Jigsaw (10×10)</h1>
+    <div class="stats">
+      <span>Snapped: <strong id="snapped-count">0</strong> / 100</span>
+      <span>Time: <strong id="timer">00:00</strong></span>
+    </div>
+    <div class="controls">
+      <button id="preview-btn" class="secondary" type="button">Toggle Hint</button>
+      <button id="shuffle-btn" type="button">New Puzzle</button>
+    </div>
+  </header>
+
+  <div id="board-wrap">
+    <canvas id="board-canvas"></canvas>
+    <div id="win-banner">
+      <h2>Puzzle Complete!</h2>
+      <p id="win-summary"></p>
+      <button id="play-again-btn" type="button">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
